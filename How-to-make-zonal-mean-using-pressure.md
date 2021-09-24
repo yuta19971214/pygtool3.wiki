@@ -26,3 +26,4 @@ ax.set_ylabel("pressure[hPa]")
 ax.set_title("CH$_4$")
 plt.show()
 ```
+
